@@ -34,7 +34,7 @@ That link is the practice target for two of these skills: run it through `verify
 
 ## What Zambo costs
 
-Free tier: every metered tool gets one free successful call per network per UTC day, plus 3 shared continue calls per day. One free wrap-up handover per day, and pickup, receipt verification, and tool discovery are always free. Day Pass: $0.99, unlimited for 24 hours. Zambo Pass: $29 for 30 days ($19 for 30 days for $ZAMBO holders). Lifetime Pass: $250 once. No annual tier.
+Free trial: 72 hours from the first successful work tool, started by verifying an email and receiving a private access key, with no card and no account. Handover pickup and receipt verification are always free, during the trial and after it. Day Pass: $0.99 for 24 hours. Zambo Pass: $29 for 30 days ($19 for 30 days for $ZAMBO holders). Lifetime Pass: $250 once. No annual tier.
 
 Add Zambo to your AI directly: https://zambo.dev/add/
 
