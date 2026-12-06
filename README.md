@@ -19,14 +19,15 @@ npx skills add zambodotdev/zambo-skills
 
 ## The skills
 
-- [zambo](skills/zambo/SKILL.md): connect to Zambo and run real work with receipts.
+Five skills, one canonical skill per job:
+
 - [zambo-work](skills/zambo-work/SKILL.md): run a real job through Zambo's tools end to end, trial gate included, and hand back the result, its receipt, and a clean handover.
-- [aer1-verifier](skills/aer1-verifier/SKILL.md): check an AER-1 receipt and read its run record, step by step, free with no key.
-- [zambo-receipts](skills/zambo-receipts/SKILL.md): verify an AER-1 receipt and contest a "done" claim.
-- [verify-before-done](skills/verify-before-done/SKILL.md): the completion contract: re-fetch reality, recompute the digest, attach the receipt, then claim done.
+- [aer1-verifier](skills/aer1-verifier/SKILL.md): check an AER-1 receipt and read its run record, step by step, free with no key, and state exactly what the verdict means.
+- [verify-before-done](skills/verify-before-done/SKILL.md): the completion contract: before claiming done, check your receipts and attach them, or state plainly that the work is unrecorded.
 - [handover](skills/handover/SKILL.md): carry work from one AI to another with HANDOVER: wrap up here, pick up free in any other AI.
-- [verify-receipt](skills/verify-receipt/SKILL.md): check a Zambo receipt against the verify endpoint and state exactly what the verdict means.
 - [zambo-init](skills/zambo-init/SKILL.md): wire Zambo into a project permanently (MCP entry in .mcp.json, working loop in AGENTS.md) so every session uses it by default.
+
+Consolidated 2026-12-06: the former zambo, verify-receipt, and zambo-receipts skills were merged into zambo-work and aer1-verifier, which now carry their unique content. One skill per job, no overlaps.
 
 ## Worked example, with a real receipt from 2026-11-16
 
@@ -34,7 +35,7 @@ On 2026-11-16, a `live_price` call through https://zambo.dev/mcp returned a Bitc
 
 https://zambo.dev/run/f1dd10f7-7c53-4532-9cf2-ec0147e3f516
 
-That link is the practice target for two of these skills: run it through `verify-receipt` to check it against the verify endpoint, and through `zambo-receipts` to practice stating the verdict exactly. A receipt proves the saved result was not changed since the call ran. It does not prove the answer was right.
+That link is the practice target for `aer1-verifier`: check it against the verify endpoint and practice stating the verdict exactly. A receipt proves the saved result was not changed since the call ran. It does not prove the answer was right.
 
 ## What Zambo costs
 

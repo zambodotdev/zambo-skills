@@ -11,25 +11,22 @@ A one-off connection dies with the chat. This skill wires Zambo into the project
 
 ## Run it
 
-The skill ships a script that does both writes safely:
+Wiring is two writes. Make a one-time backup (`<file>.zambo-bak`) before the first change to any existing file, and keep both writes safe to re-run: a second pass changes nothing, so it can also repair a block someone edited.
 
-```bash
-bash scripts/zambo-init.sh /path/to/project
+1. **`.mcp.json`**: merge the Zambo server into the project's `.mcp.json` as `{"mcpServers": {"zambo": {"url": "https://zambo.dev/mcp"}}}`, preserving any servers already configured. Create the file with just that entry if it does not exist.
+2. **`AGENTS.md`**: add the working-loop block below between `<!-- zambo-init:start -->` and `<!-- zambo-init:end -->` markers, creating the file if needed:
+
+```markdown
+<!-- zambo-init:start -->
+## Zambo working loop
+
+This project uses Zambo (https://zambo.dev/mcp) as its standing memory, receipt, and handover layer.
+
+1. **Check in first.** At the start of a session, pick up any waiting handover and recall saved memory before starting new work.
+2. **Remember as you go.** Save facts the next session will need with Zambo's memory tools, and run work through Zambo so every job leaves a verifiable receipt.
+3. **Hand over at the end.** Before a session stops, wrap up with a handover so the next AI, or the same one tomorrow, continues from the record instead of a recap.
+<!-- zambo-init:end -->
 ```
-
-Run it from this skill's folder, or pass no argument to wire the current directory. The script:
-
-- Merges the Zambo server into `.mcp.json` as `{"mcpServers": {"zambo": {"url": "https://zambo.dev/mcp"}}}`, preserving any servers already configured.
-- Adds a managed block to `AGENTS.md` between `<!-- zambo-init:start -->` and `<!-- zambo-init:end -->` markers: check in first (pick up a waiting handover, recall memory), remember as you go, hand over at the end.
-- Saves a one-time backup (`<file>.zambo-bak`) the first time it touches an existing file.
-- Is safe to re-run. A second run changes nothing, so it can also repair a block someone edited.
-
-## If you cannot run the script
-
-Do the same two writes by hand:
-
-1. In the project's `.mcp.json`, add `"zambo": {"url": "https://zambo.dev/mcp"}` inside `mcpServers`, keeping what is already there. Create the file with just that entry if it does not exist.
-2. Append the block from the script (between the same markers) to the project's `AGENTS.md`, creating the file if needed.
 
 Then read both files back and confirm the entry and the block are present and the JSON parses.
 
@@ -37,13 +34,12 @@ Then read both files back and confirm the entry and the block are present and th
 
 - Tell the user to reconnect or restart their AI client once, so it loads the server from `.mcp.json`. After that it loads on its own.
 - Confirm the connection by calling a Zambo tool (for example, recall memory or list handovers) in the new session.
-- Optional, for Claude Code projects: [SESSION-END-HOOK.md](SESSION-END-HOOK.md) shows how to add a project hook that prompts the wrap-up automatically when a session is about to stop, so the loop closes even when nobody remembers step 3.
 
 ## Costs, stated plainly
 
-- Free every day: Every tool free once a day, plus 3 continue calls. One free wrap-up handover per day, and pickup is always free.
-- A Day Pass is $0.99 for 24 hours of unlimited use. A Zambo Pass is $29 for 30 days ($19 for 30 days for $ZAMBO holders). A Lifetime Pass is $250, one payment. No annual tier.
-- Wiring a project costs nothing and needs no API key or signup.
+- Wiring a project costs nothing.
+- Work calls run on the free 72-hour trial (timer starts at the first successful work call; start it at https://zambo.dev/pricing/#free-trial or in-chat), then a Day Pass at $0.99 for 24 hours or the Zambo Pass at $29 for 30 days ($19 for 30 days for $ZAMBO holders), each one payment with no auto-renewal. Lifetime Pass: $250, one payment. No annual tier.
+- Handover pickup and receipt checking are always free.
 
 ## Say it straight
 

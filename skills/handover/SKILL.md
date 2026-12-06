@@ -9,7 +9,7 @@ Zambo is the verifiable work layer for AI. Its flagship flow, HANDOVER, wraps up
 
 ## What you need
 
-- The Zambo MCP server connected at https://zambo.dev/mcp. It is free and needs no API key or signup.
+- The Zambo MCP server connected at https://zambo.dev/mcp. Adding the server is free. Work calls, including the wrap-up, run on the free 72-hour trial or a pass (see Costs).
 - Tools used: `handover` (wrap up / create), `handover_accept` (pick up), `handover_status`, `handover_list`.
 
 If Zambo is not connected, tell the user to add the MCP URL above to their AI client, then continue.
@@ -21,21 +21,24 @@ If Zambo is not connected, tell the user to add the MCP URL above to their AI cl
 - The user is delivering work to a client and wants the client to see proof of each step.
 - The user asks you to save state so another agent can take over.
 
-Do not spend a wrap-up on a trivial exchange that is already finished. Each caller gets one free wrap-up per day (see Costs).
+Do not spend a wrap-up on a trivial exchange that is already finished.
 
 ## The flow
 
 1. **Save what matters first.** If key facts live only in this conversation, store them with Zambo's memory tools before wrapping, so the receiving AI can recall them verbatim.
-2. **Call `handover`** to wrap up the session. It returns a handover id and a link of the form https://zambo.dev/handover/<id>.
-3. **Give the user the link.** One link is the whole package: the receiving side opens it to see the work, step by step, each step carrying its verifiable receipt. A client viewing the link can accept the work or flag a problem with it.
-4. **In the receiving AI, call `handover_accept`** with the handover id to pick up. Pickup restores the context so work continues where it left off. Pickup is always free and never counts against any allowance.
+2. **Call `handover`** to wrap up the session, with `session_id`, `recipient`, `goal`, `summary`, and `next_steps` all set in the first call. It returns a handover id and a pickup link of the form https://zambo.dev/handover/<id>?token=<token>.
+3. **Give the user the link.** One link is the whole package: the receiving side opens it to see the work, step by step, each step carrying its verifiable receipt. A client viewing the link can accept the work or flag a problem with it. The token in the link is a private capability: share the full link only with the intended recipient; the same URL without the token shows the public record only.
+4. **In the receiving AI, call `handover_accept`** with the handover id and token to pick up. Pickup restores the context so work continues where it left off. Pickup is always free.
 5. **Check state when needed** with `handover_status` (where a handover stands, including client acceptance) or `handover_list` (recent handovers).
+
+If a wrap-up call is refused because no trial or pass is active, that is the trial gate, not an error: the `zambo-work` skill's Step 4 walks through starting the free 72-hour trial and retrying the same call.
 
 ## Costs, stated plainly
 
-- Free every day: Every tool free once a day, plus 3 continue calls. One free wrap-up handover per day, and pickup is always free. The wrap-up is the `handover` call.
-- Pickup (`handover_accept`) is always free, in any AI, for the sender and for a different recipient alike.
-- If the free wrap-up is used up, a Day Pass is $0.99 for 24 hours of unlimited use. Agents may pay it themselves in USDC on Base via x402; humans check out at https://zambo.dev/day-pass. A Zambo Pass is $29 for 30 days ($19 for 30 days for $ZAMBO holders). A Lifetime Pass is $250, one payment. No annual tier.
+- Free trial: 72 hours from the first successful work call, started by verifying an email. No card, no account. The wrap-up is a work call, so it runs on the trial or a pass.
+- Pickup (`handover_accept`) is always free, in any AI, for the sender and for a different recipient alike, during the trial and after it.
+- Day Pass: $0.99 for 24 hours, one payment, no auto-renewal. Zambo Pass: $29 for 30 days ($19 for 30 days for $ZAMBO holders). Lifetime Pass: $250, one payment. No annual tier.
+- Receipt checking at https://zambo.dev/verify/ is always free.
 
 ## What to promise, and what not to promise
 
