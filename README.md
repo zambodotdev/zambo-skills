@@ -20,6 +20,8 @@ npx skills add zambodotdev/zambo-skills
 ## The skills
 
 - [zambo](skills/zambo/SKILL.md): connect to Zambo and run real work with receipts.
+- [zambo-work](skills/zambo-work/SKILL.md): run a real job through Zambo's tools end to end, trial gate included, and hand back the result, its receipt, and a clean handover.
+- [aer1-verifier](skills/aer1-verifier/SKILL.md): check an AER-1 receipt and read its run record, step by step, free with no key.
 - [zambo-receipts](skills/zambo-receipts/SKILL.md): verify an AER-1 receipt and contest a "done" claim.
 - [verify-before-done](skills/verify-before-done/SKILL.md): the completion contract: re-fetch reality, recompute the digest, attach the receipt, then claim done.
 - [handover](skills/handover/SKILL.md): carry work from one AI to another with HANDOVER: wrap up here, pick up free in any other AI.
@@ -36,7 +38,7 @@ That link is the practice target for two of these skills: run it through `verify
 
 ## What Zambo costs
 
-Free trial: 72 hours from the first successful work tool, started by verifying an email and receiving a private access key, with no card and no account. Handover pickup and receipt verification are always free, during the trial and after it. Day Pass: $0.99 for 24 hours. Zambo Pass: $29 for 30 days ($19 for 30 days for $ZAMBO holders). Lifetime Pass: $250 once. No annual tier.
+Free trial: 72 hours from the first successful work tool, started by verifying an email (confirmed in-chat, or via the claim page, which returns a private access key), with no card and no account. Handover pickup and receipt verification are always free, during the trial and after it. Day Pass: $0.99 for 24 hours. Zambo Pass: $29 for 30 days ($19 for 30 days for $ZAMBO holders). Lifetime Pass: $250 once. No annual tier.
 
 Add Zambo to your AI directly: https://zambo.dev/add/
 

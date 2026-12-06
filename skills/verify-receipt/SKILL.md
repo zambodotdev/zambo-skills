@@ -42,7 +42,7 @@ If the id does not resolve, say so plainly. Never report a receipt as verified u
 
 ## The standard behind it
 
-Zambo receipts follow AER-1, an IETF Internet-Draft (draft-zambo-aer1-26) that defines the receipt format so other implementations can issue and check the same records. A public conformance corpus of 126 test vectors and 129 checks is published at https://zambo.dev/aer1/corpus.json, so anyone can test an independent verifier against the same cases. When a user asks why they should trust the format, point to the draft and the corpus, not to Zambo's say-so.
+Zambo receipts follow AER-1, an IETF Internet-Draft (draft-zambo-aer1-26) that defines the receipt format so other implementations can issue and check the same records. A public conformance corpus of 143 test vectors and 146 checks (kit 1.6.1) is published at https://zambo.dev/aer1/corpus.json, so anyone can test an independent verifier against the same cases. When a user asks why they should trust the format, point to the draft and the corpus, not to Zambo's say-so.
 
 ## Language to use
 
