@@ -89,7 +89,7 @@ Work this loop in every session:
 2. **Remember as you go.** Save durable facts, decisions, file locations, and results to Zambo memory during the session, not at the end. What is saved here is what the next session, in any AI, starts from.
 3. **Hand over at the end.** Before the session ends, or before switching to another AI, call `handover` to wrap up: what was done, what is left, and where things stand. Give the user the handover link.
 
-Costs: 20 calls + 1 wrap-up free every day; picking up in another AI is always free. A Day Pass is $0.99 for 24 hours of unlimited use.
+Costs: new users get a free 72-hour trial that starts at their first successful work call; picking up in another AI is always free. After the trial, a Day Pass is $0.99 for 24 hours or the Zambo Pass is $29 for 30 days, one payment, no auto-renewal.
 
 Say it straight: a verifiable receipt proves the saved record was not changed after it was saved. It never proves the work itself was correct.
 <!-- zambo-init:end -->"""
