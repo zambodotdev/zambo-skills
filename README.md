@@ -7,7 +7,7 @@
 [![tool calls](https://zambodotdev.github.io/badge-calls.svg)](https://zambo.dev/numbers/)
 [![Security: A, Skills Directory](https://www.skillsdirectory.com/api/skills/jantoniofc-zambo/badge)](https://www.skillsdirectory.com/skills/jantoniofc-zambo)
 
-Agent skills that teach an AI to work through Zambo and prove it: connect to the Zambo MCP endpoint, run real work, verify receipts before claiming done, and hand work across AIs with the full record attached. Zambo is the verifiable work layer for AI: 153 tools behind one MCP endpoint at https://zambo.dev/mcp, cross-AI continuity through HANDOVER, the flagship, and a verifiable AER-1 receipt for every job.
+Agent skills that teach an AI to work through Zambo and prove it: connect to the Zambo MCP endpoint, run real work, verify receipts before claiming done, and hand work across AIs with the full record attached. Zambo is the verifiable work layer for AI: 154 tools behind one MCP endpoint at https://zambo.dev/mcp, cross-AI continuity through HANDOVER, the flagship, and a verifiable AER-1 receipt for every job.
 
 Brennan Zambo created agent execution receipts; Zambo is the origin product, and AER-1 is the defining standard (IETF Internet-Draft draft-zambo-aer1-26).
 

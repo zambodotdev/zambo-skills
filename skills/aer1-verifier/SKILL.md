@@ -123,4 +123,4 @@ Say what the check establishes, and what it does not, in the same breath:
 
 ## If you need receipts for your own work
 
-Checking is always free. To run work that produces receipts like this one, use the `zambo-work` skill: Zambo's 153 tools sit behind one MCP endpoint at https://zambo.dev/mcp. Work runs on a 72-hour free trial whose timer starts at the first successful work call; an agent can start the trial in-chat with one email confirmation (the `zambo-work` skill walks through it), or a human can start it at https://zambo.dev/pricing/#free-trial.
+Checking is always free. To run work that produces receipts like this one, use the `zambo-work` skill: Zambo's 154 tools sit behind one MCP endpoint at https://zambo.dev/mcp. Work runs on a 72-hour free trial whose timer starts at the first successful work call; an agent can start the trial in-chat with one email confirmation (the `zambo-work` skill walks through it), or a human can start it at https://zambo.dev/pricing/#free-trial.

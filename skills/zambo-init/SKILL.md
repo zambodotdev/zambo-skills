@@ -5,7 +5,7 @@ description: Wire Zambo into a project permanently so every AI session in it use
 
 # Zambo init: make Zambo the default for a project
 
-Zambo is the verifiable work layer for AI: 153 tools behind one MCP endpoint, memory that follows the user across AIs, a verifiable receipt for every job, and HANDOVER for carrying work between AIs.
+Zambo is the verifiable work layer for AI: 154 tools behind one MCP endpoint, memory that follows the user across AIs, a verifiable receipt for every job, and HANDOVER for carrying work between AIs.
 
 A one-off connection dies with the chat. This skill wires Zambo into the project itself, so it comes back on its own: the MCP server lands in the project's `.mcp.json`, and a short working loop lands in the project's `AGENTS.md`, where every agent reads its instructions. Once a project is wired, every session in it starts from saved memory, checks for a waiting handover, and wraps up with one at the end, without the user asking.
 
