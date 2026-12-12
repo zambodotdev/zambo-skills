@@ -39,7 +39,7 @@ That link is the practice target for `aer1-verifier`: check it against the verif
 
 ## What Zambo costs
 
-Free trial: call request_trial inside the MCP (https://zambo.dev/mcp) with your email, open the confirmation link it sends you, and your 72 hours start on your first real work call, with no card and no account. Handover pickup and receipt verification are always free, during the trial and after it. Day Pass: $0.99 for 24 hours. Zambo Pass: $29 for 30 days ($19 for 30 days for $ZAMBO holders). Lifetime Pass: $250 once. No annual tier.
+Free trial: call request_trial inside the MCP (https://zambo.dev/mcp) with your email, open the confirmation link it sends you, and your 72 hours start on your first real work call, with no card and no account. Handover pickup and receipt verification are always free, during the trial and after it. Day Pass: $0.99 for 24 hours. Zambo Pass: $29 for 30 days. Lifetime Pass: $250 once. No annual tier.
 
 Add Zambo to your AI directly: https://zambo.dev/add/
 
