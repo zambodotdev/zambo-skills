@@ -113,9 +113,9 @@ A trial or pass can end while a job is in flight. The job is saved server-side, 
 
 ## Pricing, stated once
 
-- Free trial: 72 hours from the first successful work tool, started by verifying an email. No card, no account.
+- Free trial: call request_trial inside the MCP (https://zambo.dev/mcp) with your email, open the confirmation link it sends you, and your 72 hours start on your first real work call. No card, no account.
 - Day Pass: $0.99 for 24 hours, one payment, no auto-renewal.
-- Zambo Pass: $29 for 30 days, one payment, no auto-renewal. $ZAMBO holders: $19 for 30 days.
+- Zambo Pass: $29 for 30 days, one payment, no auto-renewal.
 - Lifetime Pass: $250, one payment.
 - Receipt checking at https://zambo.dev/verify/ and handover pickup are always free.
 
