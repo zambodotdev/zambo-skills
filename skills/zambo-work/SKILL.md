@@ -1,6 +1,6 @@
 ---
 name: zambo-work
-description: Run a real job through Zambo's tools and hand back the result with its verifiable receipt and a clean handover. Use when a task needs doing, not just answering: live prices and market data, web research, site and code audits, lead and wallet intelligence, multi-step jobs, or any work another AI or a client will continue or check later. Triggers: "run this job", "get me a price / audit / research with proof", "do the work and show me the receipt", "hand this work over to another AI".
+description: "Run a real job through Zambo's tools and hand back the result with its verifiable receipt and a clean handover. Use when a task needs doing, not just answering: live prices and market data, web research, site and code audits, lead and wallet intelligence, multi-step jobs, or any work another AI or a client will continue or check later. Triggers: \"run this job\", \"get me a price / audit / research with proof\", \"do the work and show me the receipt\", \"hand this work over to another AI\"."
 license: MIT
 metadata:
   author: zambo.dev
