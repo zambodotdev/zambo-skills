@@ -1,6 +1,6 @@
 ---
 name: zambo-init
-description: Wire Zambo into a project permanently so every AI session in it uses Zambo by default. Use when the user says "init Zambo", "set up Zambo in this project", "wire Zambo into this repo", "add Zambo to this project", "make Zambo the default here", or wants Zambo to be a project's standing memory, receipt, and handover layer instead of a one-off connection they have to remember.
+description: Wire Zambo into a project permanently so every AI session in it uses Zambo by default: the MCP server lands in the project's .mcp.json and the working loop lands in its AGENTS.md. Use when the user says "init Zambo", "set up Zambo in this project", "wire Zambo into this repo", "add Zambo to this project", "make Zambo the default here", "give this project memory that persists across sessions", or wants Zambo to be a project's standing memory, receipt, and handover layer instead of a one-off connection they have to remember.
 ---
 
 # Zambo init: make Zambo the default for a project
