@@ -19,8 +19,9 @@ npx skills add zambodotdev/zambo-skills
 
 ## The skills
 
-Five skills, one canonical skill per job:
+Seven skills, one canonical skill per job, plus the router that picks between them:
 
+- [zambo-router](skills/zambo-router/SKILL.md): start here when you are not sure which Zambo skill fits the job in front of you; it opens with the free trial and routes you in one step.
 - [zambo-work](skills/zambo-work/SKILL.md): run a real job through Zambo's tools end to end, trial gate included, and hand back the result, its receipt, and a clean handover.
 - [aer1-verifier](skills/aer1-verifier/SKILL.md): check an AER-1 receipt and read its run record, step by step, free with no key, and state exactly what the verdict means.
 - [verify-before-done](skills/verify-before-done/SKILL.md): the completion contract: before claiming done, check your receipts and attach them, or state plainly that the work is unrecorded.
