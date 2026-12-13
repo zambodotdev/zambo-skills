@@ -1,10 +1,10 @@
 ---
 name: agent-audit-trail
-description: "Build an audit trail of AI agent work that a client, auditor, or your own leadership can check without trusting the agent or you. Use this skill when someone will ask 'show me what the agent did, and prove the record was not edited': client delivery sign-off, compliance or SOC 2 evidence requests, incident reconstruction, weekly reporting on what your agents actually did, or handing a job to another team or AI with its history attached. Triggers: 'audit trail for my agents', 'prove what the agent did', 'client wants evidence of the work', 'reconstruct what the agent did yesterday', 'evidence pack for the auditor', 'show your work'. Work run through the Zambo MCP endpoint issues an AER-1 execution receipt for every call, and handovers bind a job's steps and receipts into one record a second party can open, check, and sign off on. A receipt proves the saved record has not changed since it was saved. It never proves the work was correct."
+description: "Build an audit trail of AI agent work that a client, auditor, or your own leadership can check without trusting the agent or you. Use this skill when someone will ask 'show me what the agent did, and prove the record was not edited': client delivery sign-off, compliance or SOC 2 evidence requests, incident reconstruction, an agent activity log, weekly reporting on what your agents actually did, accountability for a specific agent action, or handing a job to another team or AI with its history attached. Triggers: 'audit trail for my agents', 'prove what the agent did', 'log of what my agent did', 'client wants evidence of the work', 'reconstruct what the agent did yesterday', 'evidence pack for the auditor', 'show your work'. Work run through the Zambo MCP endpoint issues an AER-1 verifiable receipt for every call, and a handover binds a job's steps and receipts into one record a second party can open, check, and sign off on. A receipt proves the saved record has not changed since it was saved. It never proves the work was correct."
 license: MIT
 metadata:
   author: zambo.dev
-  version: "1.0.1"
+  version: "1.0.2"
   homepage: https://zambo.dev
 compatibility: claude, cursor, codex, windsurf, cline, gemini
 ---
