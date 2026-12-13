@@ -1,6 +1,6 @@
 ---
 name: aer1-verifier
-description: "Check an AER-1 execution receipt yourself and state exactly what it proves. Use when someone hands you a receipt id, a zambo.dev/run link, or a claim that an AI agent did work and you need to check the record before trusting or citing it: \"verify this receipt\", \"check this run\", \"is this receipt valid\", \"prove it\", \"did that agent really do this\", \"tamper-check this record\", \"read the run record\", \"what does this receipt actually prove\". Also use before citing any agent result as evidence, and when a receipt is offered in a client dispute. Verification is free and needs no key, no account, and no Zambo connection."
+description: "Check an AER-1 execution receipt yourself and state exactly what it proves. Use when someone hands you a receipt id, a zambo.dev/run link, or a claim that an AI agent did work and you need to check the record before trusting or citing it: \"verify this receipt\", \"check this run\", \"is this receipt valid\", \"prove it\", \"was this record changed\", \"tamper-check this record\", \"read the run record\", \"what does this receipt actually prove\". Also use before citing any agent result as evidence, and when a receipt is offered in a client dispute. Verification is free and needs no key, no account, and no MCP connection."
 license: MIT
 metadata:
   author: zambo.dev
