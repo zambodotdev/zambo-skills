@@ -38,8 +38,14 @@ Then read both files back and confirm the entry and the block are present and th
 ## Costs, stated plainly
 
 - Wiring a project costs nothing.
-- Work calls run on the free 72-hour trial (timer starts at the first successful work call; start it at https://zambo.dev/pricing/#free-trial or in-chat), then a Day Pass at $0.99 for 24 hours or the Zambo Pass at $29 for 30 days, each one payment with no auto-renewal. Lifetime Pass: $250, one payment. No annual tier.
+- Work calls run on the free 72-hour trial: call request_trial inside the MCP (https://zambo.dev/mcp) with your email, open the confirmation link it sends you, and your 72 hours start on your first real work call. Then a Day Pass at $0.99 for 24 hours or the Zambo Pass at $29 for 30 days, each one payment with no auto-renewal. Lifetime Pass: $250, one payment. No annual tier.
 - Handover pickup and receipt checking are always free.
+
+The claim call, exactly as sent to https://zambo.dev/mcp:
+
+```json
+{"jsonrpc":"2.0","id":1,"method":"tools/call","params":{"name":"request_trial","arguments":{"email":"you@example.com"}}}
+```
 
 ## Say it straight
 
