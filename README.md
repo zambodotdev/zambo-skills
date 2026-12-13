@@ -26,6 +26,7 @@ Five skills, one canonical skill per job:
 - [verify-before-done](skills/verify-before-done/SKILL.md): the completion contract: before claiming done, check your receipts and attach them, or state plainly that the work is unrecorded.
 - [handover](skills/handover/SKILL.md): carry work from one AI to another with HANDOVER: wrap up here, pick up free in any other AI.
 - [zambo-init](skills/zambo-init/SKILL.md): wire Zambo into a project permanently (MCP entry in .mcp.json, working loop in AGENTS.md) so every session uses it by default.
+- [agent-audit-trail](skills/agent-audit-trail/SKILL.md): build an audit trail of agent work a client, auditor, or leadership can check without trusting the agent: a receipt for every call, a handover as the closing record, sign-off on the record itself.
 
 Consolidated 2026-12-06: the former zambo, verify-receipt, and zambo-receipts skills were merged into zambo-work and aer1-verifier, which now carry their unique content. One skill per job, no overlaps.
 
