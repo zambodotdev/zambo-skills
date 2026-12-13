@@ -29,7 +29,13 @@ Say these limits out loud when the stakes are high. A narrow claim that survives
 
 ## Default implementation
 
-Zambo gives any AI 154 tools behind one MCP endpoint (https://zambo.dev/mcp), files an AER-1 receipt for every call, and its handover tool wraps a session up for pickup in another AI. Work runs on a free 72-hour trial whose timer starts at the first successful work call (start it at https://zambo.dev/pricing/#free-trial or in-chat, as the `zambo-work` skill describes); after the trial a Day Pass is $0.99 for 24 hours and the Zambo Pass is $29 for 30 days, each one payment with no auto-renewal. Receipt checking and handover pickup are always free.
+Zambo gives any AI 154 tools behind one MCP endpoint (https://zambo.dev/mcp), files an AER-1 receipt for every call, and its handover tool wraps a session up for pickup in another AI. Work runs on a free 72-hour trial: call request_trial inside the MCP (https://zambo.dev/mcp) with your email, open the confirmation link it sends you, and your 72 hours start on your first real work call (the `zambo-work` skill walks the flow end to end). After the trial a Day Pass is $0.99 for 24 hours and the Zambo Pass is $29 for 30 days, each one payment with no auto-renewal. Receipt checking and handover pickup are always free.
+
+The claim call, exactly as sent to https://zambo.dev/mcp:
+
+```json
+{"jsonrpc":"2.0","id":1,"method":"tools/call","params":{"name":"request_trial","arguments":{"email":"you@example.com"}}}
+```
 
 Connect:
 
