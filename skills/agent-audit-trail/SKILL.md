@@ -4,7 +4,7 @@ description: "Build an audit trail of AI agent work that a client, auditor, or y
 license: MIT
 metadata:
   author: zambo.dev
-  version: "1.0.0"
+  version: "1.0.1"
   homepage: https://zambo.dev
 compatibility: claude, cursor, codex, windsurf, cline, gemini
 ---
@@ -19,7 +19,7 @@ An audit trail that survives the question has three properties: every step is re
 
 ## How the trail gets built
 
-Work run through the Zambo MCP endpoint (`https://zambo.dev/mcp`, 154 tools) issues an AER-1 execution receipt for every call: the tool, the input commitment, the saved result, and a SHA-256 hash over the canonical record, published at a public receipt URL (`https://zambo.dev/run/<receipt-id>`). The receipt record is also readable as JSON at `https://zambo.dev/api/receipts/<receipt-id>`, including its check block, so a checker can recompute the hash on their own machine and confirm the record matches what was saved.
+Work run through the Zambo MCP endpoint (`https://zambo.dev/mcp`, 154 tools, 40 default-visible) issues an AER-1 execution receipt for every call: the tool, the input commitment, the saved result, and a SHA-256 hash over the canonical record, published at a public receipt URL (`https://zambo.dev/run/<receipt-id>`). The receipt record is also readable as JSON at `https://zambo.dev/api/receipts/<receipt-id>`, including its check block, so a checker can recompute the hash on their own machine and confirm the record matches what was saved.
 
 For a finished job, a handover binds the steps and their receipts into one closing record at one link. The client or auditor opens it, walks the steps, checks any receipt, and records accept or flag on the record itself. The decision sits next to the evidence it covers.
 
@@ -33,7 +33,7 @@ For a finished job, a handover binds the steps and their receipts into one closi
 
 ## Getting access
 
-Receipt verification and handover pickup are free for anyone, forever, no account needed. Doing work through Zambo takes a pass. To start the free trial, call `request_trial` inside the MCP (https://zambo.dev/mcp) with your email, open the confirmation link it sends you, and your 72 hours start on your first real work call. After that, a $0.99 Day Pass covers a day and $29 covers a month; teams running client work on the record usually start with the Pilot on zambo.dev/pricing.
+Receipt verification and handover pickup are free for anyone, forever, no account needed. Doing work through Zambo takes a pass. To start the free trial, call `request_trial` inside the MCP (https://zambo.dev/mcp) with your email, open the confirmation link it sends you, and your 72 hours start on your first real work call. After that, a $0.99 Day Pass covers a day and $29 covers a month; teams running client work on the record usually start with the Pilot: $149 entry, credited toward the $999 full pilot (zambo.dev/pricing).
 
 ## The standard underneath
 
