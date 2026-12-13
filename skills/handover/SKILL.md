@@ -1,6 +1,6 @@
 ---
 name: handover
-description: Carry work from one AI to another with Zambo HANDOVER. Use when the user wants to switch AIs or models mid-task, continue in a different app (Claude, ChatGPT, Grok, Cursor, Gemini), wrap up a session and resume later elsewhere, hand work to a client or teammate with proof of what was done, or says things like "wrap this up", "hand this over", "pick this up in Claude", "continue this in another AI", or "send this to my client". Pickup in the receiving AI is always free.
+description: Carry work from one AI to another with Zambo HANDOVER. One link holds the goal, the summary, the next steps, and the session's steps, with a verifiable receipt for each step, and pickup in the receiving AI is always free. Use when the user wants to switch AIs or models mid-task, continue in a different app (Claude, ChatGPT, Grok, Cursor, Gemini), resume a session later somewhere else, hand a half-finished job to the next agent without losing the thread, or deliver work to a client or teammate with the saved record and a verifiable receipt for each step. Triggers: "wrap this up", "hand this over", "agent handoff", "pick this up in Claude", "continue this in ChatGPT", "switch models without losing the work", "my context window is full, save this for the next agent", "send this to my client with the saved record and its verifiable receipts".
 ---
 
 # Handover with Zambo
