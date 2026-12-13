@@ -35,10 +35,16 @@ If a wrap-up call is refused because no trial or pass is active, that is the tri
 
 ## Costs, stated plainly
 
-- Free trial: 72 hours from the first successful work call, started by verifying an email. No card, no account. The wrap-up is a work call, so it runs on the trial or a pass.
+- Free trial: call request_trial inside the MCP (https://zambo.dev/mcp) with your email, open the confirmation link it sends you, and your 72 hours start on your first real work call. No card, no account. The wrap-up is a work call, so it runs on the trial or a pass.
 - Pickup (`handover_accept`) is always free, in any AI, for the sender and for a different recipient alike, during the trial and after it.
 - Day Pass: $0.99 for 24 hours, one payment, no auto-renewal. Zambo Pass: $29 for 30 days. Lifetime Pass: $250, one payment. No annual tier.
 - Receipt checking at https://zambo.dev/verify/ is always free.
+
+The claim call, exactly as sent to https://zambo.dev/mcp:
+
+```json
+{"jsonrpc":"2.0","id":1,"method":"tools/call","params":{"name":"request_trial","arguments":{"email":"you@example.com"}}}
+```
 
 ## What to promise, and what not to promise
 
