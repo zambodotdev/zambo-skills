@@ -33,7 +33,7 @@ For a finished job, a handover binds the steps and their receipts into one closi
 
 ## Getting access
 
-Receipt verification and handover pickup are free for anyone, forever, no account needed. Doing work through Zambo takes a pass. To start the free trial, call `request_trial` inside the MCP (https://zambo.dev/mcp) with your email, open the confirmation link it sends you, and your 72 hours start on your first real work call. After that, a $0.99 Day Pass covers a day and $29 covers a month; teams running client work on the record usually start with the Pilot: $149 entry, credited toward the $999 full pilot (zambo.dev/pricing).
+Receipt verification and handover pickup are free for anyone, forever, no account needed. Doing work through Zambo takes a pass. To start the free trial, call `request_trial` inside the MCP (https://zambo.dev/mcp) with your email, open the confirmation link it sends you, and your 72 hours start on your first real work call. After that, a $0.99 Day Pass covers a day and $29 covers a month; the Pilot is $149 entry, credited toward the $999 full pilot (zambo.dev/pricing).
 
 ## The standard underneath
 
