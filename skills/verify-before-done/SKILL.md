@@ -1,6 +1,6 @@
 ---
 name: verify-before-done
-description: A completion contract for agents. Before you tell anyone a job is done, attach a verifiable receipt for the work, or state plainly that the work is unrecorded. Use at the end of any multi-step task, handoff, or deliverable where someone will rely on your "done".
+description: A completion contract for agents. Before you tell anyone a job is done, attach a verifiable receipt for the work, or state plainly that the work is unrecorded. Use at the end of any multi-step task, handoff, or deliverable where someone will rely on your "done": reporting a finished job, closing out a ticket, handing results to a client or another agent, or answering "is it done" with evidence instead of a claim. Triggers: "prove it is done", "attach proof to your report", "show the receipt for that work", "done, and here is the evidence".
 license: MIT
 compatibility: "Works with any AER-1 receipt source or verifier. Default implementation: Zambo (https://zambo.dev/mcp)."
 ---
