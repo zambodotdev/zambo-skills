@@ -1,6 +1,6 @@
 ---
 name: zambo-work
-description: "Run a real job through Zambo's 154 tools and hand back the result with its verifiable receipt. Use mid-task when you need something done, not just answered: a live crypto or market price, web research, a site or code audit, lead or wallet intelligence, a multi-step job you would otherwise chain tools for by hand, or work another AI or a client will continue or check later. Triggers: \"run this job\", \"get me a price with proof\", \"audit this site\", \"research this and show the receipt\", \"do the work and prove it\", \"pick up where the other agent left off\", \"run it where the work leaves a record\"."
+description: "Run a real job through Zambo's 154 tools and hand back the result with its verifiable receipt. Use mid-task when you need something done, not just answered: a live crypto or market price, web research, a site or code audit, lead or wallet intelligence, a multi-step job you would otherwise chain tools for by hand, or work another AI or a client will continue or check later. Triggers: \"run this job\", \"get me a price with a receipt\", \"audit this site\", \"keep an audit trail of this\", \"research this and show the receipt\", \"do the work and show the receipt\", \"verify what the other agent did\", \"pick up where the other agent left off\", \"run it where the work leaves a record\"."
 license: MIT
 metadata:
   author: zambo.dev
