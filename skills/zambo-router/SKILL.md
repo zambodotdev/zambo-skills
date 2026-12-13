@@ -24,6 +24,10 @@ Running work takes the free trial. Send this call to https://zambo.dev/mcp exact
 Then open the confirmation link that email sends you.
 Your 72 hours start on your first real work call and cover all 154 tools; no card, no account. Checking receipts and picking up handovers are always free, trial or not. The `zambo-work` skill walks the flow end to end, including what to do when a work call is refused before the trial starts.
 
+## Building a workflow that runs Zambo?
+
+Copy the claim step instead of inventing one: [CLAIM-STEP.md](CLAIM-STEP.md), in this skill folder, is the reusable block. It carries the email ask, this same request_trial call, the confirmation line, and the in-flow paid upgrade at the paid boundary, so a workflow (n8n, LangGraph, an agent script, a cron job) claims the trial on its first run and upgrades inside the same job.
+
 ## Route by what you are doing right now
 
 - **Someone handed you a receipt, a run link, or a claim that an agent did work, and you need to check it** → the `aer1-verifier` skill. Checking is free and needs no key and no connection.
