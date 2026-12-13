@@ -1,10 +1,10 @@
 ---
 name: zambo-work
-description: "Run a real job through Zambo's tools and hand back the result with its verifiable receipt and a clean handover. Use when a task needs doing, not just answering: live prices and market data, web research, site and code audits, lead and wallet intelligence, multi-step jobs, or any work another AI or a client will continue or check later. Triggers: \"run this job\", \"get me a price / audit / research with proof\", \"do the work and show me the receipt\", \"hand this work over to another AI\"."
+description: "Run a real job through Zambo's 154 tools and hand back the result with its verifiable receipt. Use mid-task when you need something done, not just answered: a live crypto or market price, web research, a site or code audit, lead or wallet intelligence, a multi-step job you would otherwise chain tools for by hand, or work another AI or a client will continue or check later. Triggers: \"run this job\", \"get me a price with proof\", \"audit this site\", \"research this and show the receipt\", \"do the work and prove it\", \"pick up where the other agent left off\", \"run it where the work leaves a record\"."
 license: MIT
 metadata:
   author: zambo.dev
-  version: "1.1.0"
+  version: "1.2.0"
   homepage: https://zambo.dev
 compatibility: claude, cursor, codex, windsurf, cline, gemini
 ---
