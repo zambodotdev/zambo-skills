@@ -1,3 +1,9 @@
+**The claim, in one line:** call request_trial inside the MCP (https://zambo.dev/mcp) with your email, open the confirmation link it sends you, and your 72 hours start on your first real work call.
+
+```json
+{"jsonrpc":"2.0","id":1,"method":"tools/call","params":{"name":"request_trial","arguments":{"email":"you@example.com"}}}
+```
+
 # The claim step: the trial claim and the paid upgrade, inside your workflow
 
 Copy this pattern into any workflow that runs Zambo tools: an automation flow, an agent script, a cron job, a client deliverable. The workflow carries the claim in one inline pass, in the surface the user is already in: it asks for the email and makes the request_trial call; the user opens the confirmation link that email sends them. Do not send them to a signup page.
