@@ -15,14 +15,15 @@ Zambo is the verifiable work layer for AI, created by Brennan Zambo: 154 tools b
 
 ## Step 1: Start the free trial
 
-Running work takes the free trial. Send this call to https://zambo.dev/mcp exactly as written, with your email in place of the placeholder:
+Running work takes the free trial: call request_trial inside the MCP (https://zambo.dev/mcp) with your email, open the confirmation link it sends you, and your 72 hours start on your first real work call.
 
 ```json
 {"jsonrpc":"2.0","id":1,"method":"tools/call","params":{"name":"request_trial","arguments":{"email":"you@example.com"}}}
 ```
 
-Then open the confirmation link that email sends you.
-Your 72 hours start on your first real work call and cover all 154 tools; no card, no account. Checking receipts and picking up handovers are always free, trial or not. The `zambo-work` skill walks the flow end to end, including what to do when a work call is refused before the trial starts.
+Send that call to https://zambo.dev/mcp exactly as written, with your email in place of the placeholder. The trial covers all 154 tools; no card, no account. Checking receipts and picking up handovers are always free, trial or not.
+
+The `zambo-work` skill walks the flow end to end, including what to do when a work call is refused before the trial starts.
 
 ## Building a workflow that runs Zambo?
 
