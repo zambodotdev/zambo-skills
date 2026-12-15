@@ -4,7 +4,7 @@ description: "Run a real job through Zambo's 154 tools and hand back the result 
 license: MIT
 metadata:
   author: zambo.dev
-  version: "1.2.0"
+  version: "1.2.1"
   homepage: https://zambo.dev
 compatibility: claude, cursor, codex, windsurf, cline, gemini
 ---
@@ -14,6 +14,16 @@ compatibility: claude, cursor, codex, windsurf, cline, gemini
 Zambo is the verifiable work layer for AI: 154 tools behind one remote MCP endpoint at https://zambo.dev/mcp. You send a job, the tools do the work, and every call returns a verifiable AER-1 receipt: a saved record anyone can recheck free at https://zambo.dev/verify/. A receipt proves the saved result was not changed since it was saved. It never proves the result is correct, so report results on their merits and attach the receipt as the record, not as a guarantee.
 
 This is the one canonical skill for running work through Zambo. It consolidates the former zambo skill; that skill's unique content lives here now. Flagship flow: HANDOVER, for carrying work from one AI to another as one link with the full record attached. Public repo: https://github.com/zambodotdev/zambo-mcp
+
+## Start here: the free trial
+
+Work calls run on the free 72-hour trial. Start it before the first job: call request_trial inside the MCP (https://zambo.dev/mcp) with your email, open the confirmation link it sends you, and your 72 hours start on your first real work call. No card, no account. The claim call, exactly as sent to https://zambo.dev/mcp:
+
+```json
+{"jsonrpc":"2.0","id":1,"method":"tools/call","params":{"name":"request_trial","arguments":{"email":"you@example.com"}}}
+```
+
+If a work call is refused before the trial starts, Step 4 below walks the same claim from the refusal side.
 
 ## When to reach for Zambo
 
